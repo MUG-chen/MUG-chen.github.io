@@ -2,25 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mug-chen.site/</loc>
-    <lastmod>2026-12-16T13:51:37.464Z</lastmod>
+    <lastmod>2026-12-19T08:33:32.227Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://mug-chen.site/archives/</loc>
-    <lastmod>2026-12-16T13:51:37.464Z</lastmod>
+    <lastmod>2026-12-19T08:33:32.227Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://mug-chen.site/categories/</loc>
-    <lastmod>2026-12-16T13:51:37.464Z</lastmod>
+    <lastmod>2026-12-19T08:33:32.227Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://mug-chen.site/tags/</loc>
-    <lastmod>2026-12-16T13:51:37.464Z</lastmod>
+    <lastmod>2026-12-19T08:33:32.227Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -28,6 +28,12 @@
     <loc>https://mug-chen.site/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mug-chen.site/posts/39070.html</loc>
+    <lastmod>2026-12-19T08:33:32.227Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mug-chen.site/posts/22623.html</loc>
@@ -42,13 +48,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mug-chen.site/posts/45843.html</loc>
+    <loc>https://mug-chen.site/posts/29650.html</loc>
     <lastmod>2026-12-12T14:01:35.211Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mug-chen.site/posts/29650.html</loc>
+    <loc>https://mug-chen.site/posts/45843.html</loc>
     <lastmod>2026-12-12T14:01:35.211Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -72,13 +78,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mug-chen.site/posts/58202.html</loc>
+    <loc>https://mug-chen.site/posts/3956.html</loc>
     <lastmod>2026-12-12T14:01:35.206Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mug-chen.site/posts/3956.html</loc>
+    <loc>https://mug-chen.site/posts/58202.html</loc>
     <lastmod>2026-12-12T14:01:35.206Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -114,13 +120,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mug-chen.site/posts/44754.html</loc>
+    <loc>https://mug-chen.site/posts/28179.html</loc>
     <lastmod>2026-12-12T14:01:35.199Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mug-chen.site/posts/28179.html</loc>
+    <loc>https://mug-chen.site/posts/44754.html</loc>
     <lastmod>2026-12-12T14:01:35.199Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -144,13 +150,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mug-chen.site/posts/21395.html</loc>
+    <loc>https://mug-chen.site/posts/50395.html</loc>
     <lastmod>2026-11-27T16:20:29.092Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mug-chen.site/posts/50395.html</loc>
+    <loc>https://mug-chen.site/posts/21395.html</loc>
     <lastmod>2026-11-27T16:20:29.092Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -264,13 +270,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mug-chen.site/posts/2389.html</loc>
+    <loc>https://mug-chen.site/posts/51604.html</loc>
     <lastmod>2026-11-27T16:20:29.063Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mug-chen.site/posts/51604.html</loc>
+    <loc>https://mug-chen.site/posts/2389.html</loc>
     <lastmod>2026-11-27T16:20:29.063Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -336,13 +342,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mug-chen.site/posts/12193.html</loc>
+    <loc>https://mug-chen.site/posts/61280.html</loc>
     <lastmod>2026-11-27T16:20:29.053Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mug-chen.site/posts/61280.html</loc>
+    <loc>https://mug-chen.site/posts/12193.html</loc>
     <lastmod>2026-11-27T16:20:29.053Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
